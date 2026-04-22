@@ -1,0 +1,57 @@
+/* Full screen center */
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #5b8a8a;
+  font-family: Arial, sans-serif;
+}
+
+/* Container centers everything */
+.container {
+  text-align: center;
+}
+
+/* Game grid centered */
+.game {
+  display: grid;
+  grid-template-columns: repeat(3, 120px);
+  gap: 15px;
+  justify-content: center;  /* ⭐ THIS FIXES YOUR ISSUE */
+  margin: 20px 0;
+}
+
+/* Boxes */
+.box {
+  width: 120px;
+  height: 120px;
+  background: #e6e6b8;
+  font-size: 50px;
+  color: brown;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.box:hover {
+  background: #dcdca3;
+}
+
+/* Text */
+h1 {
+  margin-bottom: 10px;
+}
+
+#winner {
+  margin-top: 10px;
+}
+
+/* Button */
+button {
+  padding: 8px 15px;
+  cursor: pointer;
+}
